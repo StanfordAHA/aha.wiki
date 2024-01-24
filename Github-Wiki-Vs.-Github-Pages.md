@@ -24,4 +24,8 @@
     <td>Pages are pure markdown</td>
     <td>Each page needs a special header with metadata such as "title," "author," "layout," etc.</td>
   <tr/>
+  <tr>
+    <td>Can generate custom navigation sidebar e.g. <a href=https://github.com/adriantanasa/github-wiki-sidebar>https://github.com/adriantanasa/github-wiki-sidebar</a></td>
+    <td>Can probably generate custom sidebar but I don't know how (haven't looked actually)</td>
+  <tr/>
 <table/>
