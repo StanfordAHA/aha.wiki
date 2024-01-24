@@ -3,12 +3,6 @@
 This website is for onboarding new students into the AHA project. The website describes how to use docker and the basic AHA application flow. To learn more about the project (people, publications, etc.) navigate to https://aha.stanford.edu/. 
 
 
-### Table of Contents
-<i>Note TOC links only work on the
-[Pages]([https://stanfordaha.github.io/aha-wiki-page/)
-site!</i>
-
-
 #### Development and Debugging
 
 * **[Docker Setup](01_docker.md)** for AHA development environment
