@@ -5,7 +5,11 @@
     <td>Can edit and preview directly in github GUI as files in `_pages/` subdirectory of `aha-wikipages` repo</td>
   <tr/>
   <tr>
-    <td>Can edit locally but cannot preview online until pages have been pushed to master</td>
+    <td>When editing online, "save page" immediately takes you to updated wiki</td>
+    <td>Yeah, not so much</td>
+  <tr/>
+  <tr>
+    <td>Can edit locally but cannot preview online until pages are pushed to master</td>
     <td>Same</td>
   <tr/>
   <tr>
@@ -15,9 +19,5 @@
   <tr>
     <td>While browsing wiki, if you see a page you want to update, simply click "edit" button and do it</td>
     <td>While browsing wiki, if you see a page you want to update, it's a whole deal</td>
-  <tr/>
-  <tr>
-    <td>When editing online, "save page" immediately takes you back to updated wiki</td>
-    <td>Yeah, not so much</td>
   <tr/>
 <table/>
