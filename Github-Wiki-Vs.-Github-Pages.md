@@ -20,4 +20,8 @@
     <td>While browsing wiki, if you see a page you want to update, simply click "edit" button and do it</td>
     <td>While browsing wiki, if you see a page you want to update, it's a whole deal</td>
   <tr/>
+  <tr>
+    <td>Pages are pure markdown</td>
+    <td>Each page needs a special header with metadata such as "title," "author," "layout," etc.</td>
+  <tr/>
 <table/>
