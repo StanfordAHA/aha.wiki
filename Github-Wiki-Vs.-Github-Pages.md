@@ -25,9 +25,15 @@
     <td>Each page needs a special header with metadata such as "title," "author," "layout," etc.</td>
   <tr/>
   <tr>
-    <td>Can generate custom navigation sidebar e.g. <a href=https://github.com/adriantanasa/github-wiki-sidebar>adriantanasa/github-wiki-sidebar</a>, <a href=https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki>creating-a-footer-or-sidebar-for-your-wiki</a>
-</td>
+    <td>Can generate custom navigation sidebar e.g. <a href=https://github.com/adriantanasa/github-wiki-sidebar>adriantanasa/github-wiki-sidebar</a>, <a href=https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki>creating-a-footer-or-sidebar-for-your-wiki</a></td>
     <td>Can probably generate custom sidebar but I don't know how (haven't looked actually)</td>
+  <tr/>
+  <tr>
+    <td>Source files and wiki accessible via same url <a href=https://github.com/StanfordAHA/aha/wiki>https://github.com/StanfordAHA/aha/wiki</a>
+    <td>Source files and wiki are separate urls
+        <a href=https://stanfordaha.github.io/aha-wiki-page>https://stanfordaha.github.io/aha-wiki-page</a>,
+        <a href=https://github.com/StanfordAHA/aha-wiki-page>https://github.com/StanfordAHA/aha-wiki-page</a>
+    </td>
   <tr/>
 <table/>
 
