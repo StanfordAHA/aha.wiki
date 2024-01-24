@@ -1,1 +1,23 @@
-Here is a new page
+<table>
+  <tr><th>Wiki</th><th>Pages</th></tr>
+  <tr>
+    <td>Can edit and preview directly in github GUI via "wiki" tab in `aha` repo</td>
+    <td>Can edit and preview directly in github GUI as files in `_pages/` subdirectory of `aha-wikipages` repo</td>
+  <tr/>
+  <tr>
+    <td>Can edit locally but cannot preview online until pages have been pushed to master</td>
+    <td>Same</td>
+  <tr/>
+  <tr>
+    <td>Resides in a separate but linked repo, reachable via "wiki" tab of the main `aha` repo</td>
+    <td>Resides in a separate repo, else every update would also impact main repo</td>
+  <tr/>
+  <tr>
+    <td>While browsing wiki, if you see a page you want to update, simply click "edit" button and do it</td>
+    <td>While browsing wiki, if you see a page you want to update, it's a whole deal</td>
+  <tr/>
+  <tr>
+    <td>When editing online, "save page" immediately takes you back to updated wiki</td>
+    <td>Yeah, not so much</td>
+  <tr/>
+<table/>
