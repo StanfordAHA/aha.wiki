@@ -1,5 +1,3 @@
-### Tradeoffs: Github Pages Vs. Github Wiki
-
 Currently we use Github Pages to implement our Aha wiki. But what if
 we used the native Github Wiki mechanism instead? Below are some of
 the tradeoffs, as I see them. Also, I have prepared prototypes so you
@@ -45,6 +43,10 @@ can compare our docs as
         <a href=https://github.com/StanfordAHA/aha-wiki-page>https://github.com/StanfordAHA/aha-wiki-page</a>,<br/>
         <a href=https://stanfordaha.github.io/aha-wiki-page>https://stanfordaha.github.io/aha-wiki-page</a>
     </td>
+  <tr/>
+  <tr>
+    <td>Source file changes appear to update wiki immediately</td>
+    <td>Sometimes it takes a minute for source file changes to propagate to the wiki (Pages) site</td>
   <tr/>
 <table/>
 
