@@ -5,7 +5,7 @@ This website is for onboarding new students into the AHA project. The website de
 
 #### Development and Debugging
 
-* **[Docker Setup](01_docker.md)** for AHA development environment
+* **[[Docker Setup|Docker]]** for AHA development environment
 
 * **[AHA Git Tips](10_aha_git_tips.md)**
 
