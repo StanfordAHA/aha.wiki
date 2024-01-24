@@ -1,9 +1,3 @@
----
-title: CGRA Design Flow
-author: XXX
-date: 2022-01-02 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 Our CGRA design flow generates **both the CGRA-based hardware accelerator and the application compiler**. The main feature of AHA project is the **co-design** of accelerators and compilers, where the compiler updates automatically as the accelerator evolves.
 

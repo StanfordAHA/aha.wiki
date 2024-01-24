@@ -1,9 +1,3 @@
----
-title: Design files
-author: XXX
-date: 2022-01-08 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 # design_top.json
 `design_top.json` contains the fully mapped application with configured PE tiles, MEM tiles, IO tiles, and registers. It also contains all of the connections between these components. At this point, they are still abstract instances that are not yet mapped to the physical MEM and PE tiles in the CGRA array. design_top.json is a CoreIR file (https://github.com/rdaly525/coreir) and the fully mapped application is specified in `["namespaces"]["global"]["modules"]["<app_name>"]`. The `["instances"]` field has the MEM, PE, and IO instances along with their configurations. The `["connections"]` field lists the wirings between instance pins.

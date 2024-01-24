@@ -1,9 +1,3 @@
----
-title: PnR
-author: XXX
-date: 2022-01-07 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 This is a link to a good book which provide a very clear explanation for the concept and algorithms about different stages in PnR. 
 

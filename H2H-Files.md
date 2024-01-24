@@ -1,9 +1,3 @@
----
-title: H2H Description
-author: XXX
-date: 2022-01-03 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 Under each application folder, there are two files that describe the application in Halide.
 

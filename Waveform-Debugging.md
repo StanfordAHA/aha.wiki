@@ -1,9 +1,3 @@
----
-title: Waveform Debugging Tips
-author: XXX
-date: 2022-01-09 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 # PE tile important signals
 Navigate to `/top/dut/Interconnect_inst0/Tile_X00_Y01/PE_inst0/PE_inner_W_inst0/PE_inner/mem_ctrl_PE_onyx_flat/PE_onyx_inst/onyxpeintf` (replace the X and Y coordinates with PE you are interested in)

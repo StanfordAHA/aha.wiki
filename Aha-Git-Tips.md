@@ -1,9 +1,3 @@
----
-title: AHA Git Tips
-author: XXX
-date: 2022-01-10 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 ### AHA Git Tips ###
 

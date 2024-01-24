@@ -1,9 +1,3 @@
----
-title: How To Wiki
-author: steveri@stanford.edu
-date: 2024-01-24
-layout: post
----
 
 <b>HOW TO WIKI</b> using Github Pages
 

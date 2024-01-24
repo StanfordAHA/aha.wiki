@@ -1,9 +1,3 @@
----
-title: Mem tile
-author: XXX
-date: 2022-01-04 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 ![MEM Tile](/aha-wiki-page/assets/mem_tile.PNG)
 

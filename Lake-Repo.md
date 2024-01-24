@@ -1,9 +1,3 @@
----
-title: Lake repo explain
-author: XXX
-date: 2022-01-05 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 From [Github repo Correspondence](05_repo_correspondence.md), MEM tile is specified in [`./strg_ub_vec.py`](https://github.com/StanfordAHA/lake/blob/f7f2b501e91ac4764e0f94a9247079adf0eb3d99/lake/modules/strg_ub_vec.py). And Lake architecture overview is explained [here](04_Lake.md). When looking into .py file, we can see lots of module names, so let's try to link those together. 
 

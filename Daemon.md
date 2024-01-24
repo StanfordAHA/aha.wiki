@@ -1,9 +1,3 @@
----
-title: Garnet Daemon
-author: steveri@stanford.edu
-date: 2024-01-16 (Date used for order should be 2022-01-XX.)
-layout: post
----
 
 
 # Garnet Daemon
