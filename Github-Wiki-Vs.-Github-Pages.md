@@ -31,8 +31,8 @@
   <tr>
     <td>Source files and wiki accessible via same url <a href=https://github.com/StanfordAHA/aha/wiki>https://github.com/StanfordAHA/aha/wiki</a>
     <td>Source files and wiki are separate urls
-        <a href=https://stanfordaha.github.io/aha-wiki-page>https://stanfordaha.github.io/aha-wiki-page</a>,
-        <a href=https://github.com/StanfordAHA/aha-wiki-page>https://github.com/StanfordAHA/aha-wiki-page</a>
+        <a href=https://github.com/StanfordAHA/aha-wiki-page>https://github.com/StanfordAHA/aha-wiki-page</a>,
+        <a href=https://stanfordaha.github.io/aha-wiki-page>https://stanfordaha.github.io/aha-wiki-page</a>
     </td>
   <tr/>
 <table/>
