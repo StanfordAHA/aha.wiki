@@ -7,44 +7,43 @@ This website is for onboarding new students into the AHA project. The website de
 
 * **[[Docker Setup|Docker]]** for AHA development environment
 
-* **[AHA Git Tips](10_aha_git_tips.md)**
+* **[[AHA Git Tips|AHA Git Tips]]**
 
-* **[CGRA Design Flow](02_design_flow.md)**
+* **[[CGRA Design Flow|CGRA Design Flow]]**
 
-* **[Waveform Debugging Tips](09_waveform_debugging.md)**
+* **[[Waveform Debugging Tips|Waveform Debugging Tips]]**
 
 
 #### Hardware Architecture
 
-* **[Mem tile](04_lake.md)**
+* **[[Mem tile]]**
 -- An overview of the CGRA memory tile architecture.
 
 
 #### Software Architecture
 
-* **[H2H Description](03_h2h_files.md)**
+* **[[H2H Description]]**
 -- Apps are written in the `Halide` language.<br/>
 `Halide-to-Hardware` (H2H) automatically generates custom hardware for running the app.
 
-* **[Design files](08_design_files.md)**
+* **[[Design files]]**
 hold metadata used by tools in the design flow
 
-* **[Lake repo explain](05_lake_repo.md)**
+* **[[Lake repo explain]]**
 -- `Lake` is our DSL for generating memory tiles<br/>
 <i>Should this maybe just be a pointer to Lake's README file?</i>
 
-* **[PnR](07_pnr.md)**
+* **[[PnR]]**
 -- The AHA place-and-route tool, for mapping apps onto our CGRA.
 
-* **[Garnet Daemon](11_daemon.md)**
+* **[[Garnet Daemon]]**
 -- Use `garnet.py --daemon` for faster turnaround on dense-app PNR.
 
 
 #### Documentation
 
 * TBD: How To Wiki (yes please contribute to the wiki!)
+
+
+* TBD: How To Wiki (yes please contribute to the wiki!)
 * TBD: Github Pages vs. Github Wiki
-
-
-
-
