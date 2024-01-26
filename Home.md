@@ -5,7 +5,7 @@ This website is for onboarding new students into the AHA project. The website de
 
 #### Development and Debugging
 
-* **[[Docker Setup|Docker]]** for AHA development environment
+* **[[Docker Setup]]** for AHA development environment
 
 * **[[AHA Git Tips|AHA Git Tips]]**
 
@@ -16,7 +16,7 @@ This website is for onboarding new students into the AHA project. The website de
 
 #### Hardware Architecture
 
-* **[[Mem tile]]**
+* **[[Mem Tile|Mem Tile]]**
 -- An overview of the CGRA memory tile architecture.
 
 
