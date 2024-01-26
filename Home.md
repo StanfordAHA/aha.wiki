@@ -7,16 +7,16 @@ This website is for onboarding new students into the AHA project. The website de
 
 * **[[Docker Setup]]** for AHA development environment
 
-* **[[AHA Git Tips|AHA Git Tips]]**
+* **[[AHA Git Tips]]**
 
-* **[[CGRA Design Flow|CGRA Design Flow]]**
+* **[[CGRA Design Flow]]**
 
-* **[[Waveform Debugging Tips|Waveform Debugging Tips]]**
+* **[[Waveform Debugging Tips]]**
 
 
 #### Hardware Architecture
 
-* **[[Mem Tile|Mem Tile]]**
+* **[[Mem Tile]]**
 -- An overview of the CGRA memory tile architecture.
 
 
@@ -29,7 +29,7 @@ This website is for onboarding new students into the AHA project. The website de
 * **[[Design files]]**
 hold metadata used by tools in the design flow
 
-* **[[Lake repo explain]]**
+* **[[Lake Repo Explain]]**
 -- `Lake` is our DSL for generating memory tiles<br/>
 <i>Should this maybe just be a pointer to Lake's README file?</i>
 
@@ -42,8 +42,5 @@ hold metadata used by tools in the design flow
 
 #### Documentation
 
-* TBD: How To Wiki (yes please contribute to the wiki!)
-
-
-* TBD: How To Wiki (yes please contribute to the wiki!)
-* TBD: Github Pages vs. Github Wiki
+* **[[How To Wiki]]** (yes please contribute to the wiki!)
+* **[[Github Wiki vs. Github Pages]]** A discussion of the tradeoffs
