@@ -150,7 +150,7 @@ when ready. All requests require at least on review by a non-author.  Keep pull
 requests as minimal as possible. Organize branches by features and bug fixes.
 
 ## Testing
-This repository uses the [pytest](https://docs.pytest.org/en/latest/index.html)
+Our repositories use the [pytest](https://docs.pytest.org/en/latest/index.html)
 framework.  To install, run `pip install pytest`.
 
 We suggest consulting the [pytest
