@@ -156,7 +156,7 @@ framework.  To install, run `pip install pytest`.
 We suggest consulting the [pytest
 documentation](https://docs.pytest.org/en/latest/contents.html#toc) for full
 documentation including installation, tutorials, and PDF documents. Here we
-will cover the basic way `pytest` is used specifically for this repository.
+will cover the basic way `pytest` is used specifically for our repositories.
 
 ### Assertions
 The standard pattern for writing `pytest` tests is to use the Python `assert`
