@@ -1,7 +1,7 @@
 # Style Guide
 
 ## Version Control
-All files and collateral which we want under version control should be checked into this repo. Mainly this includes core source files, scripts, light-weight docs (e.g. .md files), and config files (e.g. .xml files). Big files (e.g. PDF documents, images) should rarely be checked into this repo; Google Drive and Dropbox are much better tools for that.
+All files and collateral which we want under version control should be checked into a repo. Mainly this includes core source files, scripts, light-weight docs (e.g. .md files), and config files (e.g. .xml files). Big files (e.g. PDF documents, images) should rarely be checked into the repo; Google Drive and Dropbox are much better tools for that.
 
 ### Commit Messages
 We **strongly encourage** everyone to follow standard commit message protocols. See here for a great primer on commit messages: https://chris.beams.io/posts/git-commit/.<br/>
