@@ -13,6 +13,8 @@ This website is for onboarding new students into the AHA project. The website de
 
 * **[[Waveform Debugging Tips]]**
 
+* **[[Style Guide]] for AHA repos
+
 
 #### Hardware Architecture
 
