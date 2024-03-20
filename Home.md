@@ -2,6 +2,11 @@
 
 This website is for onboarding new students into the AHA project. The website describes how to use docker and the basic AHA application flow. To learn more about the project (people, publications, etc.) navigate to https://aha.stanford.edu/. 
 
+Also see the old mh group wiki, which still has lots of good
+information, though much of it is badly outdated. It *is* a wiki, so
+please feel free to update the information at will! 
+[https://vlsiweb.stanford.edu/mediawiki](https://vlsiweb.stanford.edu/mediawiki)
+
 ### [AHA Wiki Table of Contents](TOC)
 
 **[Development and Debugging](TOC#Development_and_Debugging)**
