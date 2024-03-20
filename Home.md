@@ -4,44 +4,22 @@ This website is for onboarding new students into the AHA project. The website de
 
 #### [AHA Wiki Table of Contents](TOC)
 
-#### Development and Debugging
+**[Development and Debugging](TOC#Development_and_Debugging):**
+&nbsp;&nbsp;[[Docker Setup]]
+&nbsp;&nbsp;[[AHA Git Tips]]
+&nbsp;&nbsp;[[CGRA Design Flow]]
+&nbsp;&nbsp;[[Waveform Debugging Tips]]
+&nbsp;&nbsp;[[Style Guide]]
 
-* **[[Docker Setup]]** for AHA development environment
+**[Hardware Architecture](TOC#Hardware_Architecture):**
+&nbsp;&nbsp;[[Mem Tile]]
 
-* **[[AHA Git Tips]]**
-
-* **[[CGRA Design Flow]]**
-
-* **[[Waveform Debugging Tips]]**
-
-* **[[Style Guide]]** for AHA repos
-
-
-#### Hardware Architecture
-
-* **[[Mem Tile]]**
--- An overview of the CGRA memory tile architecture.
-
-
-#### Software Architecture
-
-* **[[H2H Description]]**
--- Apps are written in the `Halide` language.<br/>
-`Halide-to-Hardware` (H2H) automatically generates custom hardware for running the app.
-
-* **[[Design files]]**
-hold metadata used by tools in the design flow
-
-* **[[Lake Repo Explain]]**
--- `Lake` is our DSL for generating memory tiles<br/>
-<i>Should this maybe just be a pointer to Lake's README file?</i>
-
-* **[[PnR]]**
--- The AHA place-and-route tool, for mapping apps onto our CGRA.
-
-* **[[Garnet Daemon]]**
--- Use `garnet.py --daemon` for faster turnaround on dense-app PNR.
-
+**[Software Architecture](TOC#Software_Architecture):**
+&nbsp;&nbsp;[Halide-to-Hardware Description](H2H_Description)
+&nbsp;&nbsp;[Design files (metadata for the design flow)](Design_files)
+&nbsp;&nbsp;[[Lake Repo Explain]]
+&nbsp;&nbsp;[AHA place-and-route tool](PnR)
+&nbsp;&nbsp;[[Garnet Daemon]]
 
 #### Documentation
 
