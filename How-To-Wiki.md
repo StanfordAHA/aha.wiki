@@ -7,7 +7,7 @@ Everyone please contribute! Here's how:
   and/or click the "wiki" tab at the top of the aha repo
   [https://github.com/StanfordAHA/aha](https://github.com/StanfordAHA/aha)
 
-* find and edit the desired wiki page
+* find and edit the desired wiki page OR use the "New page" button to start a new page
 
 * alternatively, you can clone and edit the wiki locally
 ```
