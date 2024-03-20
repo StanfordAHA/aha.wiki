@@ -4,24 +4,22 @@ This website is for onboarding new students into the AHA project. The website de
 
 ### [AHA Wiki Table of Contents](TOC)
 
-**[Development and Debugging](TOC#Development_and_Debugging):**
-&nbsp;&nbsp;[[Docker Setup]]
-&nbsp;&nbsp;[[AHA Git Tips]]
-&nbsp;&nbsp;[[CGRA Design Flow]]
-&nbsp;&nbsp;[[Waveform Debugging Tips]]
-&nbsp;&nbsp;[[Style Guide]]
+**[Development and Debugging](TOC#Development_and_Debugging)**
+-- [[Docker Setup]]
+-- [[AHA Git Tips]]
+-- [[CGRA Design Flow]]
+-- [[Waveform Debugging Tips]]
+-- [[Style Guide]]
 
-**[Hardware Architecture](TOC#Hardware_Architecture):**
-&nbsp;&nbsp;[[Mem Tile]]
+**[Hardware Architecture](TOC#Hardware_Architecture)**
+-- [[Mem Tile]]
 
-**[Software Architecture](TOC#Software_Architecture):**
-&nbsp;&nbsp;[Halide-to-Hardware Description](H2H_Description)
-&nbsp;&nbsp;[Design files (metadata for the design flow)](Design_files)
-&nbsp;&nbsp;[[Lake Repo Explain]]
-&nbsp;&nbsp;[AHA place-and-route tool](PnR)
-&nbsp;&nbsp;[[Garnet Daemon]]
+**[Software Architecture](TOC#Software_Architecture)**
+-- [Halide-to-Hardware Description](H2H_Description)
+-- [Design files (metadata for the design flow)](Design_files)
+-- [[Lake Repo Explain]]
+-- [AHA place-and-route tool](PnR)
+-- [[Garnet Daemon]]
 
-#### Documentation
-
-* **[[How To Wiki]]** (yes please contribute to the wiki!)
-* **[[Github Wiki vs. Github Pages]]** A discussion of the tradeoffs
+**[Documentation](TOC#Documentation)**
+-- [[How To Wiki]]
