@@ -7,7 +7,7 @@ information, though much of it is badly outdated. It *is* a wiki, so
 please feel free to update the information at will! 
 [https://vlsiweb.stanford.edu/mediawiki](https://vlsiweb.stanford.edu/mediawiki)
 
-### [AHA Wiki Table of Contents](TOC)
+### [AHA Wiki Table of Contents (click here for exapnded view)](TOC)
 
 **[Development and Debugging](TOC#Development_and_Debugging)**
 -- [[Docker Setup]]
