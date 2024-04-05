@@ -48,9 +48,7 @@ The remainder of this document is laid out as follows:
     fault             leonardt/fault      d839ecaa   pytests, codecov maybe
     lassen            StanfordAHA/lassen  bd3ca67e   run.sh,coveralls
     pysv              Kuree/pysv          58c69406  
-</pre>
-
-<small><pre><i>
+<i>
 **NOTES**
 .  aha-submod-flow  Triggered by submods; rewrites trigger info and redirects to aha-flow pipeline
 .         aha-flow  Skips regressions if triggered by Garnet PR b/c redundant with tapeout-aha/garnet
@@ -59,7 +57,7 @@ The remainder of this document is laid out as follows:
 .             pysv  Most recent PASS = feb 2024, push-to-master from keyi maybe
 **TODO**
 . File an issue on the lassen pipeline, request a fix.
-</i></pre></small>
+</i></pre>
 
 
 ### DEAD stanford-aha pipelines
