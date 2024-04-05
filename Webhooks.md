@@ -50,17 +50,7 @@ The remainder of this document is laid out as follows:
     pysv              Kuree/pysv          58c69406  
 </pre>
 
-big
-
-<sub><sup>small</sup></sub>
-
-<pre><sub><sup>pss small</sup></sub></pre>
-
-<sub><sup><pre>ssp small</pre></sup></sub>
-
-
-
-<pre><sub><sup><i>
+<small><pre><i>
 **NOTES**
 .  aha-submod-flow  Triggered by submods; rewrites trigger info and redirects to aha-flow pipeline
 .         aha-flow  Skips regressions if triggered by Garnet PR b/c redundant with tapeout-aha/garnet
@@ -69,7 +59,7 @@ big
 .             pysv  Most recent PASS = feb 2024, push-to-master from keyi maybe
 **TODO**
 . File an issue on the lassen pipeline, request a fix.
-</i></sup></sub></pre>
+</i></pre></small>
 
 
 ### DEAD stanford-aha pipelines
