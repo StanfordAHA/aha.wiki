@@ -72,18 +72,17 @@ TODO
   jtag-test        sgherbst/jtag_test       6f9b3b81  Disabled     pipeline.yml
   kratos-runtime   Kuree/kratos-runtime     dc4295f3  No builds    YAML pytests
   svreal           sgherbst/svreal          f78f1e38  FAILING      pipeline.yml [4]
-</pre>
-
-<small><pre><i>
-**NOTES**
+<i>
+NOTES
  [1]"pipeline.yml" runs "regress.sh" e.g. see <https://github.com/sgherbst/anasymod/.buildkite/pipeline.yml>
  [2] LEGACY: legacy steps in buildkite repo <https://buildkite.com/stanford-aha/butterphy/steps>
  [3] YAML: yaml steps in buildkite repo e.g. <https://buildkite.com/stanford-aha/lassen/settings/steps>
  [4] FAILING: *svreal* pipeline has only been triggered five times in recorded history;
      each build ran for 4 weeks and FAILED. The most recent build was Jul 2023.
-**TODO**
+.
+TODO
   File issues on all the disabled pipelines!
-</i></pre></small>
+</i></pre>
 
 
 <!-- --------------------------------------------------------------- -->
@@ -101,10 +100,10 @@ TODO
   checkin_gf  StanfordAHA/garnet  adee71e  GF physical design tests
   fullchip    StanfordAHA/garnet  27e9132  Full-chip Amber physical design (PD)
   mflowgen    StanfordAHA/garnet  45bdf84  RTL gold, Amber ptile/mtile/gtile PD
-<small><i>
-**NOTES**
-. "checkin_gf" is currently disabled for lack of maintenance
-. "fullchip" currently runs once a week on Fridays
+<i>
+NOTES
+.."checkin_gf" is currently disabled for lack of maintenance
+.."fullchip" currently runs once a week on Fridays
 </i></pre>
 
 ### DEAD tapeout-aha pipelines
@@ -117,18 +116,16 @@ TODO
   top         StanfordAHA/garnet  f585df6  Dead and gone
   shale       hofstee/shale       b099802  Dead and will be deleted SOON
   shale-rtl   hofstee/shale       52df386  Dead and will be deleted SOON
-</pre>
-
-<small><pre><i>
-**NOTES**
+<i>
+NOTES
   The "power" pipeline invokes "$GARNET/.buildkite/pipeline_power.yml,"
   which no longer exists, and which relied on shell scripts
   "$GARNET/.buildkite/{gen,syn,report}.sh," none of which currently exist.
-.
-**TODO:**
+
+TODO
   File garnet issue and delete buildkite `tapeout-aha/power` pipeline.
-.
-**DONE:**
+
+DONE
   Deleted pipelines "shale," "shale-rtl," see <https://github.com/hofstee/shale/issues/12>.
 </i></pre></small>
 
@@ -142,16 +139,14 @@ TODO
     176824029  dep,push,pull         36f18efb
     192319827  branch/tag create/del https://readthedocs.org/api/v2/webhook/aha/115203/
                push,pull
-</pre>
-
-<small><pre><i>
-**NOTES**
+<i>
+NOTES
     "readthedocs" appears to be a long-unused documentation-generating program.
     It apparently uses a tool called "sphinx" to produce HTML documentation
     using templated information in the aha repo's "doc/" directory.
-.
+
     Also see kiwi:~steveri/0notes/readthedocs.txt, and upcoming aha github issue.
-</i></pre></small>
+</i></pre>
 
 
 <!-- --------------------------------------------------------------- -->
@@ -179,37 +174,32 @@ Hook destinations expand to e.g.
     262143997     dep,push,pull    6e6fc   stanford-aha/ garnet
     347565683     dep,push,pull    adee7    tapeout-aha/ checkin_gf
     432143515     dep,push,pull    55a73   stanford-aha/ aha-submod-flow [3]
-</pre>
-
-<small><pre><i>
-**NOTES**
+<i>
+NOTES
     (TBD) "To Be Deleted," these hooks are no longer useful.
-.
     [1] "Last delivery was unsuccessful." (Because "top" and "pe " pipelines 
          have been deleted from buildkite.) (These hooks should be deleted.)
-.
     [2] The "fullchip" pipeline is disabled at the buildkite end ("Disable all GitHub
         activity" -- https://buildkite.com/tapeout-aha/fullchip/settings/repository).
         Instead of github events, the pipeline triggers on a once-weekly schedule.
-.
     [3] "aha-submod-flow" automatically triggers "aha-flow" in the aha repo
-.
-**MORE NOTES**
+
+MORE NOTES
     There are nine hooks.  Two of the nine are dead links that should
     be removed ("pe" and "top"). That leaves seven. But pull requests
     only show four triggered buildkite pipelines: aha-flow (triggered
     by aha-submod-flow), checkin-gf, garnet, and mflowgen. This means
     "3131f", "power", and "fullchip" are somehow not responding maybe?
-.
+
     We know the "power" pipeline is broken (see above), and will
     probably be deleted soon.
-.
+
     Ah. "fullchip" settings say "Disable all GitHub activity" 
     <https://buildkite.com/tapeout-aha/fullchip/settings/repository>
-.
-**TODO**
+
+TODO
     * File issues and delete garnet hooks 132290951, 134233154 that lead to deleted pipelines pe, top
     * File issues and delete apparently-orphaned buildkite hook 3131f, see who squawks.
-</i></pre></small>
+</i></pre>
 
 <!-- OLD: see webhooks-old.txt -->
