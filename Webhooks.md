@@ -60,7 +60,7 @@ big
 
 
 
-<small><pre><i>
+<pre><sub><sup><i>
 **NOTES**
 .  aha-submod-flow  Triggered by submods; rewrites trigger info and redirects to aha-flow pipeline
 .         aha-flow  Skips regressions if triggered by Garnet PR b/c redundant with tapeout-aha/garnet
@@ -69,7 +69,7 @@ big
 .             pysv  Most recent PASS = feb 2024, push-to-master from keyi maybe
 **TODO**
 . File an issue on the lassen pipeline, request a fix.
-</i></pre></small>
+</i></sup></sub></pre>
 
 
 ### DEAD stanford-aha pipelines
