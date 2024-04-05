@@ -50,6 +50,10 @@ The remainder of this document is laid out as follows:
     pysv              Kuree/pysv          58c69406  
 </pre>
 
+big
+
+<small>small</small>
+
 <small><pre><i>
 **NOTES**
 .  aha-submod-flow  Triggered by submods; rewrites trigger info and redirects to aha-flow pipeline
@@ -103,12 +107,11 @@ The remainder of this document is laid out as follows:
   checkin_gf  StanfordAHA/garnet  adee71e  GF physical design tests
   fullchip    StanfordAHA/garnet  27e9132  Full-chip Amber physical design (PD)
   mflowgen    StanfordAHA/garnet  45bdf84  RTL gold, Amber ptile/mtile/gtile PD
-</pre>
-<small><pre><i>
+<small><i>
 **NOTES**
 . "checkin_gf" is currently disabled for lack of maintenance
 . "fullchip" currently runs once a week on Fridays
-</i></pre></small>
+</i></pre>
 
 ### DEAD tapeout-aha pipelines
 
