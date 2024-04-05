@@ -58,7 +58,7 @@ The remainder of this document is laid out as follows:
 .           lassen  Has been FAILING steadily since Nov 2023
 .             pysv  Most recent PASS = feb 2024, push-to-master from keyi maybe
 **TODO**
-.   File an issue on the lassen pipeline, request a fix.
+. File an issue on the lassen pipeline, request a fix.
 </i></pre></small>
 
 
@@ -106,8 +106,8 @@ The remainder of this document is laid out as follows:
 </pre>
 <small><pre><i>
 **NOTES**
- - "checkin_gf" is currently disabled for lack of maintenance
- - "fullchip" currently runs once a week on Fridays
+. "checkin_gf" is currently disabled for lack of maintenance
+. "fullchip" currently runs once a week on Fridays
 </i></pre></small>
 
 ### DEAD tapeout-aha pipelines
