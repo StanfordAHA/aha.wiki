@@ -192,7 +192,7 @@ MORE NOTES
     "3131f", "power", and "fullchip" are somehow not responding maybe?
 
     We know the "power" pipeline is broken (see above), and will
-    probably be deleted soon.
+    probably be deleted soon. But what about "fullchip"?
 
     Ah. "fullchip" settings say "Disable all GitHub activity" 
     <https://buildkite.com/tapeout-aha/fullchip/settings/repository>
