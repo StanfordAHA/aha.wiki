@@ -50,11 +50,11 @@ The remainder of this document is laid out as follows:
     pysv              Kuree/pysv          58c69406  
 <i>
 NOTES
-.  aha-submod-flow  Triggered by submods; rewrites trigger info and redirects to aha-flow pipeline
-.         aha-flow  Skips regressions if triggered by Garnet PR b/c redundant with tapeout-aha/garnet
-.            fault  Last build was Dec 2023, 3 months ago ish
-.           lassen  Has been FAILING steadily since Nov 2023
-.             pysv  Most recent PASS = feb 2024, push-to-master from keyi maybe
+  aha-submod-flow  Triggered by submods; rewrites trigger info and redirects to aha-flow pipeline
+         aha-flow  Skips regressions if triggered by Garnet PR b/c redundant with tapeout-aha/garnet
+            fault  Last build was Dec 2023, 3 months ago ish
+           lassen  Has been FAILING steadily since Nov 2023
+             pysv  Most recent PASS = feb 2024, push-to-master from keyi maybe
 TODO
   File an issue on the lassen pipeline, request a fix.
 </i></pre>
