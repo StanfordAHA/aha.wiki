@@ -1,13 +1,3 @@
-```
-TODO
-- grep for all TODO items - file a github issue for each - do them
--- see ~/tmpdir/webhook-issue-template.txt
-- separate detritus into e.g. webhooks-old.txt or some such
-
-- see and understand aha/README
--- who wrote it?
-```
-
 <!-- INTRO --------------------------------------------------------- -->
 Buildkite pipelines attach to github repos by means of
 *webhooks*. Here, we list all the webhooks found in our two buildkite
