@@ -52,7 +52,13 @@ The remainder of this document is laid out as follows:
 
 big
 
-<small>small</small>
+<sub><sup>small</sup></sub>
+
+<pre><sub><sup>pss small</sup></sub></pre>
+
+<sub><sup><pre>ssp small</pre></sup></sub>
+
+
 
 <small><pre><i>
 **NOTES**
