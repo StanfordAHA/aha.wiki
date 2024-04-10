@@ -55,8 +55,8 @@ NOTES
             fault  Last build was Dec 2023, 3 months ago ish
            lassen  Has been FAILING steadily since Nov 2023
              pysv  Most recent PASS = feb 2024, push-to-master from keyi maybe
-TODO
-  File an issue on the lassen pipeline, request a fix.
+DONE
+  Filed lassen issue 203 on the lassen pipeline, requesting a fix.
 </i></pre>
 
 
@@ -80,7 +80,7 @@ NOTES
  [4] FAILING: *svreal* pipeline has only been triggered five times in recorded history;
      each build ran for 4 weeks and FAILED. The most recent build was Jul 2023.
 .
-TODO
+DONE 4/10/2024
   File issues on all the disabled pipelines!
 </i></pre>
 
@@ -122,11 +122,9 @@ NOTES
   which no longer exists, and which relied on shell scripts
   "$GARNET/.buildkite/{gen,syn,report}.sh," none of which currently exist.
 
-TODO
-  File garnet issue and delete buildkite `tapeout-aha/power` pipeline.
-
 DONE
-  Deleted pipelines "shale," "shale-rtl," see <https://github.com/hofstee/shale/issues/12>.
+  * Filed garnet issue 1063 and deleted buildkite `tapeout-aha/power` pipeline.
+  * Deleted pipelines "shale," "shale-rtl," see <https://github.com/hofstee/shale/issues/12>.
 </i></pre></small>
 
 
@@ -159,53 +157,54 @@ Note: "Recent deliveries" only shows payloads for the most recent three days.
 See e.g.
 <https://github.com/StanfordAHA/garnet/settings/hooks/262143997?tab=deliveries>
 
-Hook destinations expand to e.g.
-<https://webhook.buildkite.com/deliver/3131f...>
+Hook destinations expand to e.g. <https://webhook.buildkite.com/deliver/3131f...>
 
 <pre>
     HOOK URL      ACTIONS          HOOK     DESTINATION REPO/PIPELINE
     ---------     -------------    -----    --------------------------------
     131214873     dep,push,pull    3131f    ??? (TBD)
-    132290951     dep,push,pull    f585d    tapeout-aha/ top [1] (TBD)
-    134233154     dep,push,pull    3bfd4    tapeout-aha/ pe [1] (TBD)
     137417398     push             45bdf    tapeout-aha/ mflowgen
     238893740     dep,push,pull    27e91    tapeout-aha/ fullchip [2]
     262143997     dep,push,pull    6e6fc   stanford-aha/ garnet
     347565683     dep,push,pull    adee7    tapeout-aha/ checkin_gf
     432143515     dep,push,pull    55a73   stanford-aha/ aha-submod-flow [3]
     ---------     -------------    -----    --------------------------------
+    132290951     dep,push,pull    f585d    tapeout-aha/ top [1] DELETED
+    134233154     dep,push,pull    3bfd4    tapeout-aha/ pe [1] DELETED
     141345094     dep,push,pull    483f3    tapeout-aha/ power DELETED
 
 
 <i>
 NOTES
-    (TBD) "To Be Deleted," these hooks are no longer useful.
-    [1] "Last delivery was unsuccessful." (Because "top" and "pe " pipelines 
-         have been deleted from buildkite.) (These hooks should be deleted.)
+    [1] "top" and "pe" hooks and pipelines have been deleted after falling into disrepair.
     [2] The "fullchip" pipeline is disabled at the buildkite end ("Disable all GitHub
         activity" -- https://buildkite.com/tapeout-aha/fullchip/settings/repository).
         Instead of github events, the pipeline triggers on a once-weekly schedule.
     [3] "aha-submod-flow" automatically triggers "aha-flow" in the aha repo
 
 MORE NOTES
-    There are nine hooks.  Two of the nine are dead links that should
-    be removed ("pe" and "top"). That leaves seven. But pull requests
-    only show four triggered buildkite pipelines: aha-flow (triggered
-    by aha-submod-flow), checkin-gf, garnet, and mflowgen. This means
-    "3131f", "power", and "fullchip" are somehow not responding maybe?
-
-    We know the "power" pipeline is broken (see above/below), and will
-    probably be deleted soon. But what about "fullchip"?
+    There are six hooks. But pull requests only show four triggered
+    buildkite pipelines: aha-flow (triggered by aha-submod-flow),
+    checkin-gf, garnet, and mflowgen. This means "3131f" and "fullchip"
+    are somehow not responding maybe?
 
     Ah. "fullchip" settings say "Disable all GitHub activity" 
     <https://buildkite.com/tapeout-aha/fullchip/settings/repository>
 
-    And ah, part two. "power" settings have a branch limiter, it only
-    runs if the github branch matches the pattern 'automated-power."
+    This leaves 3131f, which continues to send payloads to an unkown location.
+    https://webhook.buildkite.com/deliver/3131fa02f258c06025d0d7c5da658e9d6ed9e67d555c83fcf8
+    I have filed an issue and turned off the hook, see
+    https://github.com/StanfordAHA/garnet/issues/1065
 
 TODO
-    * File issues and delete garnet hooks 132290951, 134233154 that lead to deleted pipelines pe, top
-    * File issues and delete apparently-orphaned buildkite hook 3131f, see who squawks.
+    * Marked hook 3131f as inactive 4/10/2024. If no one squawks after a week or two, delete it.
+      Also see garnet issue 1065.
+
+DONE
+    * Filed issues and deleted garnet hooks 132290951, 134233154.
+    * Filed garnet issue 1065 on apparently-orphaned buildkite hook 3131f.
+    * Marked garnet hook 3131f as inactive.
+
 </i></pre>
 
 <!-- OLD: see webhooks-old.txt -->
