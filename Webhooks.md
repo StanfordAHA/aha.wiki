@@ -19,7 +19,7 @@ The remainder of this document is laid out as follows:
 .<br/>
 * [Tapeout-AHA Pipelines](#tapeout-aha-pipelines)
 * * [VALID tapeout-aha pipelines](#valid-tapeout-aha-pipelines)
-* * [DEAD tapeout-aha pipelines](#dead-deleted-tapeout-aha-pipelines)
+* * [DEAD tapeout-aha pipelines](#deaddeleted-tapeout-aha-pipelines)
 .<br/>
 * [Aha-Repo Webhooks](#aha-repo-webhooks)
 (webhooks in github.com/StanfordAHA/aha)
