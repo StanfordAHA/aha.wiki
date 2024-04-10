@@ -14,7 +14,7 @@ The remainder of this document is laid out as follows:
 * * [VALID stanford-aha pipelines](#valid-stanford-aha-pipelines)
 (pipelines that are currently active)
 .
-* * [DEAD stanford-aha pipelines](#dead-stanford-aha-pipelines)
+* * [DEAD/DELETED stanford-aha pipelines](#dead-stanford-aha-pipelines)
 (pipelines that have fallen into disrepair)
 .<br/>
 * [Tapeout-AHA Pipelines](#tapeout-aha-pipelines)
@@ -106,16 +106,16 @@ NOTES
 .."fullchip" currently runs once a week on Fridays
 </i></pre>
 
-### DEAD tapeout-aha pipelines
+### DEAD/DELETED tapeout-aha pipelines
 
 <pre>
   PIPELINE    GITHUB REPO         WEBHOOK  Status
   ---------   ------------------  -------  -----------------------------
-  power       StanfordAHA/garnet  483f328  Dead but not gone (yet)
-  pe          StanfordAHA/garnet  3bfd443  Dead and gone
-  top         StanfordAHA/garnet  f585df6  Dead and gone
-  shale       hofstee/shale       b099802  Dead and will be deleted SOON
-  shale-rtl   hofstee/shale       52df386  Dead and will be deleted SOON
+  power       StanfordAHA/garnet  483f328  Dead and DELETED
+  pe          StanfordAHA/garnet  3bfd443  Dead and gone (DELETED)
+  top         StanfordAHA/garnet  f585df6  Dead and gone (DELETED)
+  shale       hofstee/shale       b099802  Dead and DELETED
+  shale-rtl   hofstee/shale       52df386  Dead and DELETED
 <i>
 NOTES
   The "power" pipeline invokes "$GARNET/.buildkite/pipeline_power.yml,"
@@ -168,12 +168,15 @@ Hook destinations expand to e.g.
     131214873     dep,push,pull    3131f    ??? (TBD)
     132290951     dep,push,pull    f585d    tapeout-aha/ top [1] (TBD)
     134233154     dep,push,pull    3bfd4    tapeout-aha/ pe [1] (TBD)
-    141345094     dep,push,pull    483f3    tapeout-aha/ power (TBD)
     137417398     push             45bdf    tapeout-aha/ mflowgen
     238893740     dep,push,pull    27e91    tapeout-aha/ fullchip [2]
     262143997     dep,push,pull    6e6fc   stanford-aha/ garnet
     347565683     dep,push,pull    adee7    tapeout-aha/ checkin_gf
     432143515     dep,push,pull    55a73   stanford-aha/ aha-submod-flow [3]
+    ---------     -------------    -----    --------------------------------
+    141345094     dep,push,pull    483f3    tapeout-aha/ power DELETED
+
+
 <i>
 NOTES
     (TBD) "To Be Deleted," these hooks are no longer useful.
@@ -191,11 +194,14 @@ MORE NOTES
     by aha-submod-flow), checkin-gf, garnet, and mflowgen. This means
     "3131f", "power", and "fullchip" are somehow not responding maybe?
 
-    We know the "power" pipeline is broken (see above), and will
+    We know the "power" pipeline is broken (see above/below), and will
     probably be deleted soon. But what about "fullchip"?
 
     Ah. "fullchip" settings say "Disable all GitHub activity" 
     <https://buildkite.com/tapeout-aha/fullchip/settings/repository>
+
+    And ah, part two. "power" settings have a branch limiter, it only
+    runs if the github branch matches the pattern 'automated-power."
 
 TODO
     * File issues and delete garnet hooks 132290951, 134233154 that lead to deleted pipelines pe, top
