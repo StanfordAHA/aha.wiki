@@ -14,12 +14,12 @@ The remainder of this document is laid out as follows:
 * * [VALID stanford-aha pipelines](#valid-stanford-aha-pipelines)
 (pipelines that are currently active)
 .
-* * [DEAD/DELETED stanford-aha pipelines](#dead-stanford-aha-pipelines)
+* * [DEAD stanford-aha pipelines](#dead-stanford-aha-pipelines)
 (pipelines that have fallen into disrepair)
 .<br/>
 * [Tapeout-AHA Pipelines](#tapeout-aha-pipelines)
 * * [VALID tapeout-aha pipelines](#valid-tapeout-aha-pipelines)
-* * [DEAD tapeout-aha pipelines](#dead-tapeout-aha-pipelines)
+* * [DEAD tapeout-aha pipelines](#dead-deleted-tapeout-aha-pipelines)
 .<br/>
 * [Aha-Repo Webhooks](#aha-repo-webhooks)
 (webhooks in github.com/StanfordAHA/aha)
