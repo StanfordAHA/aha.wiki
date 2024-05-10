@@ -1,4 +1,4 @@
-Changing how regression suites are specified.
+### Changing how regression suites are specified.
 
 The CI tests that run on each aha-repo push/pull recently passed 8 hours per build, e.g.
 https://buildkite.com/stanford-aha/aha-flow/builds/9929 . These tests use our "aha regress" command on a set of 26 ish tests comprising a single test suite called "pr_aha" (previously misnamed the "daily" suite).
