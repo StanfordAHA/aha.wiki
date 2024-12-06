@@ -29,8 +29,11 @@ Example instances:
 `design.route` contains the route for each edge. First we have the Net ID, then each net is composed of segments (# is "Segment Size"). Then each segment is described. 
 
 SB: (track, x, y, side, input/output, bit_width)
+
 PORT: port_name (x, y, bit_width]
+
 REG:  reg_name (track, x, y, bit_width) (reg_name is track and direction)
+
 RMUX: rmux_name (x, y, bit_width) (rmux name is track and direction)
 
 (Side)
